@@ -1,11 +1,25 @@
-# Assessing Plan B: Bentancor and Clarke, 2014
+# Assessing Plan B
+## Bentancor and Clarke, 2014
 
 
 This repository contains all source code, public data, and the full commit history for the paper "Assessing Plan B: The Effect of the Morning After Pill on Children and Women".  Below details are provided regarding replicating tables, accessing data, and running the source code to generate the entire project.   For questions or requests, contact <damian.clarke@economics.ox.ac.uk>, or fork this repository.
 
+***
+
 ## General
 
-This paper is based upon a number of data sources and, a number of scripts written in R, Python, Stata and LaTeX.  The public repository for this project contains all raw data after the most crude cleaning has been carried out.  For example, for the population data we don't include the entire meta-data, but rather include the region-specific sheets which are imported into R when generating our main database.  However, in case of interest, I am more than happy to share any and all completely raw data.  Contact me with queries.
+This paper is based upon a number of data sources and, a number of scripts written in R, Python, Stata, LaTeX and make.  The public repository for this project contains all raw data where this data isn't too large to reasonably be quickly loaded on to github.  In the case of large data files, I make links available in the Data section of this wiki, or can send upon request.
+
+## Code
+
+All source code for data generation and estimates is provided in the following folders:
+* `./Source/Births/`
+* `./Source/Deaths/`
+* `./Source/HumanCap/`
+* `./Source/placebo/`
+* `./Source/Summary/`
+
+
 
 ## Data Sources
 The data sources are listed below, and are available in the SData/ folder:
