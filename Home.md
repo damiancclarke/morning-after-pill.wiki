@@ -1,6 +1,7 @@
-# Assessing Plan B: The Effect of the Morning After Pill on Children and Women
+# Assessing Plan B: Bentancor and Clarke, 2014
 
-Source code and full commit history for the paper "Assessing Plan B..."  For questions or requests, contact <damian.clarke@economics.ox.ac.uk>, or fork this repository.
+
+This repository contains all source code, public data, and the full commit history for the paper "Assessing Plan B: The Effect of the Morning After Pill on Children and Women".  Below details are provided regarding replicating tables, accessing data, and running the source code to generate the entire project.   For questions or requests, contact <damian.clarke@economics.ox.ac.uk>, or fork this repository.
 
 ## General
 
