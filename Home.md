@@ -46,14 +46,14 @@ Raw data comes from a number of sources.  These raw data files are available in 
 * `./Data/Covariates/MayorCharacteristics_years.csv`
   * characterisitcs of the Mayor and political party by comuna and year
 * `./Data/Deaths/DEFyyyy.csv`
-  > Censal data on fetal deaths in a year, where yyyy should be replaced by 2002, 2003, ..., 2011	
-  > Data downloaded from the Ministry of Health's [DEIS website](http://www.deis.cl/descargar-bases-de-datos/)
+  * Censal data on fetal deaths in a year, where yyyy should be replaced by 2002, 2003, ..., 2011	
+  * Data downloaded from the Ministry of Health's [DEIS website](http://www.deis.cl/descargar-bases-de-datos/)
 
 ### Interim Data
-The final datasets produced for analysis are:
+Rather than compiling all data from source, interested users can also download interim (processed) datasets.  Full details of processing can be found in the processing functions BirthGenerate.R and DeathGenerate.R.  A description of interim data along with its location is provided below.
 
-* Working/BirthsPAE.dta 
-  > characteristics of mothers/children.  Zipped due to size
+* .Data/Nacimientos/S1_Data_granular_covars.csv 
+  * Contains one line per municipality by year
 * Working/S1Data_granular_covars.csv 
   > one line per muncipality, woman, birth status
 * Working/S1Data_deaths_covars.csv 
