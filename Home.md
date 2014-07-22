@@ -13,7 +13,7 @@ This paper is based upon a number of data sources and, a number of scripts writt
 ## Code
 
 All source code for data generation and estimates is provided in the following folders:
-* `./Source/Births/`
+* `./Source/Births/`: Code to generate birth data and estimate tables 2,5,7,9 and figures 5-6.
 * `./Source/Deaths/`
 * `./Source/HumanCap/`
 * `./Source/placebo/`
