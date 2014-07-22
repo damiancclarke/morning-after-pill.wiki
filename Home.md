@@ -15,7 +15,7 @@ This paper is based upon a number of data sources and, a number of scripts writt
 All source code for data generation and estimates is provided in the following folders:
 * `./Source/Births/` : Code to generate birth data and estimate tables 2,5,7,9 and figures 5-6.
 * `./Source/Deaths/` : Code to generate fetal death data and estimate tables 3,5 and 8.
-* `./Source/HumanCap/` : Code to generate mother and child characteristic data and estimate table 4.
+* `./Source/HumanCap/` : Code to generate mother/child characteristic data and estimate tab 4.
 * `./Source/placebo/` : Code to generate placebo data (birth and deaths) and estimate table 6.
 * `./Source/Summary/` : Code to generate summary statistics table 1, and figures 1,2,3,7 and 8.
 
