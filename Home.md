@@ -52,10 +52,11 @@ Raw data comes from a number of sources.  These raw data files are available in 
 ### Interim Data
 Rather than compiling all data from source, interested users can also download interim (processed) datasets.  Full details of processing can be found in the processing functions BirthGenerate.R and DeathGenerate.R.  A description of interim data along with its location is provided below.
 
-* .Data/Nacimientos/S1_Data_granular_covars.csv 
-  * Contains one line per municipality by year
-* Working/S1Data_granular_covars.csv 
-  > one line per muncipality, woman, birth status
-* Working/S1Data_deaths_covars.csv 
-  > one line per muncipality, woman, death status
-
+* `.Data/Nacimientos/S1_Data_granular_covars.csv`
+  * Contains one line per municipality*year*pregnancy status with the number of occurrences
+* `.Data/Nacimientos/S1_Data_covars_20002011.csv`
+  * Same as above, but for entire period 2000-2011.  Used for placebo tests.
+* `.Data/Deaths/S1Data_deaths_covars.csv`
+  * Contains one line per municipality*year*pregnancy*death status with the number of occurrences
+* `.Data/Deaths/S1Data_20002011.csv`
+  * Same as above, but for entire period 2000-2011.  Used for placebo tests.
