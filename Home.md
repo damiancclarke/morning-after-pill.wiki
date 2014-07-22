@@ -21,6 +21,7 @@ All source code for data generation and estimates is provided in the following f
 
 Each file automatically exports figures and tables as .eps files (figures), and .tex files (tables) into the folders `./Figures` and `./Tables` respectively.  These can be run one-by-one in R if individual tables and images are desired.  In each case, the only change required will be replacing one line in each file which defines `proj.dir`, the location of all files.
 
+Alternatively, the entire paper, all estimates, and all data creation can be run which requires only initial raw data and source files.  This can be done by using the Makefile in the `./Paper` folder.  On Unix and Mac make will be automatically installed and so this file should run without additional software.  Windows users may need to install [GnuWin](http://gnuwin32.sourceforge.net/).  To run this Makefile, simply type `make` at the command line.
 
 ## Data Sources
 The data sources are listed below, and are available in the SData/ folder:
