@@ -2,7 +2,7 @@
 ## Bentancor and Clarke, 2014
 
 
-This repository contains all source code, public data, and the full commit history for the paper "Assessing Plan B: The Effect of the Morning After Pill on Children and Women".  Below details are provided regarding replicating tables, accessing data, and running the source code to generate the entire project.   For questions or requests, contact <damian.clarke@economics.ox.ac.uk>, or fork this repository.
+This repository contains all source code, public data, and the full commit history for the paper "Assessing Plan B: The Effect of the Morning After Pill on Children and Women".  Below details are provided regarding replicating tables, accessing data, and running the source code to generate the entire project.   For questions or requests, contact <damian.clarke@economics.ox.ac.uk>, or fork this repository.  If you are interested in this code but are not familiar with github, source files can be downloaded individually on the [Source page](https://github.com/damiancclarke/morning-after-pill/tree/master/Source) of this site.  For further details regarding git, see <http://git-scm.com/book>.
 
 ***
 
@@ -13,12 +13,13 @@ This paper is based upon a number of data sources and, a number of scripts writt
 ## Code
 
 All source code for data generation and estimates is provided in the following folders:
-* `./Source/Births/`: Code to generate birth data and estimate tables 2,5,7,9 and figures 5-6.
-* `./Source/Deaths/`
-* `./Source/HumanCap/`
-* `./Source/placebo/`
-* `./Source/Summary/`
+* `./Source/Births/` : Code to generate birth data and estimate tables 2,5,7,9 and figures 5-6.
+* `./Source/Deaths/` : Code to generate fetal death data and estimate tables 3,5 and 8.
+* `./Source/HumanCap/` : Code to generate mother and child characteristic data and estimate table 4.
+* `./Source/placebo/` : Code to generate placebo data (birth and deaths) and estimate table 6.
+* `./Source/Summary/` : Code to generate summary statistics table 1, and figures 1,2,3,7 and 8.
 
+Each file automatically exports figures and tables as .eps files (figures), and .tex files (tables) into the folders `./Figures` and `./Tables` respectively.  These can be run one-by-one in R if individual tables and images are desired.  In each case, the only change required will be replacing one line in each file which defines `proj.dir`, the location of all files.
 
 
 ## Data Sources
