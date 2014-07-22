@@ -35,15 +35,15 @@ Raw data comes from a number of sources.  These raw data files are available in 
 * `./Data/Nacimientos/Nacimientos_Chile_20002011.dta`
   * Censal data of all births in Chile between 2000 and 2011
   * Data downloaded from the Ministry of Health's [DEIS website](http://www.deis.cl/descargar-bases-de-datos/) (01/01/2013)
-* `./Data/Geographic/regionescomunas_short.csv`
+* `./Data/Comunas/regionescomunas_short.csv`
   * Official names of Chile's Regions and comunas
-* `./Data/Geographic/Comunas_datos_20062012.csv`
+* `./Data/Comunas/Comunas_datos_20062012.csv`
   * characteristics such as educ spending, health spending, female workers
   * compiled from SINIM's 'ficha comunal'.  [Online](http://www.sinim.gov.cl/indicadores/busq_serie.php)
 * `./Data/PAE/PillDist.csv`
   * Availability of Pill by region.  Coded from Dides et al 2009, 2010, 2011.
   * Distance generated as polygon centrepoint to centrepoint
-* `./Data/Covariates/MayorCharacteristics_years.csv`
+* `./Data/Alcaldes/MayorCharacteristics_years.csv`
   * characterisitcs of the Mayor and political party by comuna and year
 * `./Data/Deaths/DEFyyyy.csv`
   * Censal data on fetal deaths in a year, where yyyy should be replaced by 2002, 2003, ..., 2011	
