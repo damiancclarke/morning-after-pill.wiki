@@ -1,4 +1,5 @@
 # Assessing Plan B
+![The Morning After Pill in Chile: Teen Pregnancy](https://github.com/damiancclarke/morning-after-pill/blob/master/Figures/Reform1519.png)
 ## Bentancor and Clarke, 2014
 
 
