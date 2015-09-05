@@ -1,9 +1,13 @@
-**Assessing Plan B: Replication Code**
-_Bentancor and Clarke, 2014_
+**Assessing Plan B: Replication Code (Bentancor and Clarke, 2014)**
+
 ![The Morning After Pill in Chile: Teen Pregnancy](https://github.com/damiancclarke/morning-after-pill/blob/master/Figures/Reform1519.png)
 
+1. <a href="#intro">Introduction to this wiki</a>
 
-This repository contains all source code, public data, and the full commit history for the paper "Assessing Plan B: The Effect of the Morning After Pill on Children and Women".  Below details are provided regarding replicating tables, accessing data, and running the source code to generate the entire project.   For questions or requests, contact <damian.clarke@economics.ox.ac.uk>, or fork this repository.  If you are interested in this code but are not familiar with github, source files can be downloaded individually on the [Source page](https://github.com/damiancclarke/morning-after-pill/tree/master/Source) of this site.  For further details regarding git, see <http://git-scm.com/book>.
+<a name="intro" />
+## Introduction to this wiki
+
+This page contains all source code, public data, and the full evolution of the source code for the paper "Assessing Plan B: The Effect of the Morning After Pill on Children and Women".  Below, details are provided regarding replicating tables and figures, accessing data, and running the source code to generate the entire project.  If you are interested in this code but are not familiar with github, further details are provided below.  If you are familiar with github, simply fork this repository, and refer to the specific instructions for your operating system (Unix, Windows, or Mac) provided at right.  If you are interested in examining particular source files, these can also be downloaded individually on the [Source page](https://github.com/damiancclarke/morning-after-pill/tree/master/Source) of this site.  
 
 ***
 
